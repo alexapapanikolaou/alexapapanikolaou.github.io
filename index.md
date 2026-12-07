@@ -107,3 +107,25 @@ With the help of ChatGPT, I explored this discrepancy further and found that the
 * Supp, S. R., La Sorte, F. A., Cormier, T. A., Lim, M. C. W., Powers, D. R., Wethington, S. M., Goetz, S., & Graham, C. H. (2015). Citizen-science data provides new insight into annual and seasonal variation in migration patterns. Ecosphere, 6(1), Article 15. https://doi.org/10.1890/ES14-00290.1
 
 * Qin, H., H. Fu, Y. Yang, Y. Jiang, L. Wang, K. Zhang, C. Wang, X. Mo, D. Wu, F. Huang, and G. Mao. 2026. “A Study on Bird-Migration Patterns Based on Weather Radar and the Effect of Weather Factors on Migration Altitude: A Case Study of Qingdao, China.” Diversity 18 (5): 299. https://research.ebsco.com/c/3czfwv/search/details/qzvevz7gjr/details?ctx=yZbw4GmDTjE_K0El43zfM&facetFilter=sourceTypes%3AMTYwTU4%3D&limiters=FT1%3AY%2CDT1%3A2025-10-20%2F2026-10-20&pos=3&q=climate+change+effects+migration+patterns&searchMode=all
+
+## Final Project: How is xAI's Colossus data center cluster affecting the local environment? <br>
+[View the full repository here.](https://github.com/alexapapanikolaou/04-earth-data-final-project)<br>
+<br>
+
+**Bibliography**
+
+* Federation of American Scientists. 2026. “Tracking Hyperscale AI Data Center Growth with Satellite Imagery.” https://fas.org/publication/tracking-hyperscale/
+
+* Gauld, Varon, Balasus, and Cusworth. 2026. “Quantifying AI Data Center Nitrogen Oxide (NOₓ) Emissions from Space.” arXiv preprint. https://arxiv.org/abs/2608.22153
+
+* Guidi, G., F. Dominici, T. Squartini, C. Sprinkle, J. Gilmour, K. Butler, E. Bell, S. Delaney, and F. J. Bargagli-Stoffi. 2026. “Assessing the Carbon Emissions and Energy Consumption of US Hyperscale Data Centres.” *Nature Sustainability*. https://doi.org/10.1038/s41893-026-01985-7
+
+* Hilt, E. 2026. “xAI Built an Illegal Power Plant to Power Its Data Center.” Southern Environmental Law Center. April 14, 2026. https://www.selc.org/news/xai-built-an-illegal-power-plant-to-power-its-data-center/
+
+* Molla. 2026. “In My Backyard? Digital Heat Islands and the Environmental Justice of AI Infrastructure in Phoenix.” *Climate Physics and Atmospheric Science*. https://doi.org/10.1016/j.cpas.2026.100016
+
+* Qiang, Huang, Liu, and Lee. 2026. “Temporary Gas Turbines Powering a US AI Data Center Created a Cross-State Air Pollution Hotspot.” arXiv preprint. https://arxiv.org/abs/2611.06115
+
+* Sailor et al. 2026. “Data Center Waste Heat as an Emerging Urban Thermal Hazard: First Field Measurements of Neighborhood-Scale Air Temperature Impacts.” *Journal of Engineering for Sustainable Buildings and Cities* 7 (2). https://doi.org/10.1115/1.4071922
+
+* Simon, E. 2026. “‘A Different Set of Rules’: Thermal Drone Footage Shows Musk’s AI Power Plant Flouting Clean Air Regulations.” *Floodlight*. February 13, 2026. https://floodlightnews.org/thermal-drone-footage-musk-ai-plant-epa-rules/
