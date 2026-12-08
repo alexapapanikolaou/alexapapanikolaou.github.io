@@ -120,7 +120,7 @@ Beyond air pollution, data centers can have a myriad of other consequences for t
 Sailor et al. (2026) further investigated these thermal impacts through direct air temperature measurements surrounding four operational data centers in Phoenix. The researchers recorded average downwind warming of 0.7–0.9°C, with maximum increases of 2.2°C and detectable warming up to 500 m from facility boundaries.
 I selected xAI’s Colossus data center cluster because of its rapid development, reliance on dedicated natural gas power generation, and proximity to communities already experiencing significant environmental health burdens.
 
-Between 2024 and 2026, xAI developed four major infrastructure sites in the Memphis–Southaven metropolitan area, all occupying previously developed industrial or commercial properties:
+Between 2024 and 2026, xAI rapidly developed four major infrastructure sites in the Memphis–Southaven metropolitan area, all occupying previously developed industrial or commercial properties:
 
 * Colossus 1: A former Electrolux factory that began operating as a data center in September 2024.
 * Colossus 2: A former warehouse acquired in March 2025.
@@ -156,7 +156,7 @@ LANDSAT Surface Temp
 **Results & Discussion**  <br>
 Vegetation: 
 Relative NDVI declined at three of the four sites. Between 2017 and 2026, Colossus 2 decreased from +0.02 to −0.23, while Colossus 3 decreased from −0.04 to −0.34. However, these declines began around 2020, before xAI acquired the properties, suggesting that previous development contributed to the observed vegetation patterns.
-Southaven exhibited the clearest temporal association with xAI’s development, with relative NDVI declining sharply to −0.21 in 2026. Colossus 1 maintained relatively stable NDVI values, potentially reflecting the reuse of an existing industrial facility.
+Southaven exhibited the clearest association with xAI’s development, with relative NDVI declining sharply to −0.21 in 2026. Colossus 1 maintained relatively stable NDVI values, potentially reflecting the reuse of an existing industrial facility.
 
 Land Surface Temperature:  <br>
 Colossus 1 was approximately 3.3°C warmer than its surroundings before 2024 and 5.0°C warmer by 2026. During the turbine study period, its relative temperature was approximately 1.0°C higher than during corresponding historical months. Warming despite relatively stable NDVI suggests that vegetation changes alone may not explain this increase.
