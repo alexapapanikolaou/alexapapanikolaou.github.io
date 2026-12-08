@@ -164,8 +164,7 @@ I also looked specifically at the time periods associated with turbine activity 
 
 **Results & Discussion**  <br>
 Vegetation: 
-Relative NDVI declined at three of the four sites. Between 2017 and 2026, Colossus 2 decreased from +0.02 to −0.23, while Colossus 3 decreased from −0.04 to −0.34. However, these declines began around 2020, before xAI acquired the properties, suggesting that previous development contributed to the observed vegetation patterns.
-Southaven exhibited the clearest association with xAI’s development, with relative NDVI declining sharply to −0.21 in 2026. Colossus 1 maintained relatively stable NDVI values, potentially reflecting the reuse of an existing industrial facility.
+Relative NDVI declined at three of the four sites. Between 2017 and 2026, Colossus 2 decreased from +0.02 to −0.23, while Colossus 3 decreased from −0.04 to −0.34. However, these declines began around 2020, before xAI acquired the properties, which could suggest that these changes were do to outside factors like previous development or on site operations. Each of the sites were built upon previously developed buildings. 
 
 Land Surface Temperature:  <br>
 Colossus 1 was approximately 3.3°C warmer than its surroundings before 2024 and 5.0°C warmer by 2026. During the turbine study period, its relative temperature was approximately 1.0°C higher than during corresponding historical months. Warming despite relatively stable NDVI suggests that vegetation changes alone may not explain this increase.
@@ -175,7 +174,7 @@ Southaven exhibited an overall decline in relative surface temperature. However,
 These findings complement Molla’s (2026) Digital Heat Island framework by demonstrating the importance of historical land use when attributing environmental changes to data center development. The warming observed at Colossus 1 is also consistent with the potential contribution of anthropogenic waste heat examined by Sailor et al. (2026), although its source cannot be isolated through this analysis.
 
 **Limitations and Conclusion**  <br>
-One limitation was the type of temperature data that I chose to use. Landsat measures daytime surface temperature rather than ambient air temperature, making it difficult to distinguish anthropogenic waste heat from solar heating. Turbine operation could not be independently confirmed at the time of each satellite observation.
+One limitation was the type of temperature data that I chose to use. Landsat measures surface temperature, specifically during the day, rather than ambient air temperature, making it difficult to distinguish anthropogenic waste heat from solar heating. The Sailor et al. (2026) study used air temperature, and while the Molla (2026) study did use land surface temperature, they used ECOSTRESS rather than Landsat which passes over a site multiple times throughout a day and night. I included an additional notebook in my repository where I begin to attempt to use ECOSTRESS land surface temperature to run te same analysis, but the data download was much larger and I ran into problems. 
 
 Overall, the findings highlight both the potential and limitations of satellite imagery for evaluating the localized environmental impacts of AI infrastructure. Incorporating historical baselines is particularly important for distinguishing pre-existing industrial environmental conditions from changes associated with data center development. Given the documented air pollution surrounding the Colossus cluster, further investigation of its thermal impacts would contribute to a more comprehensive understanding of the environmental burdens experienced by surrounding communities.
 
