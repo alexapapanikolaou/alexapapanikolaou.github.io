@@ -111,6 +111,19 @@ With the help of ChatGPT, I explored this discrepancy further and found that the
 ## Final Project: How is xAI's Colossus data center cluster affecting the local environment? <br>
 [View the full repository here.](https://github.com/alexapapanikolaou/04-earth-data-final-project)<br>
 <br>
+**Background**
+**Methods**
+
+**Figures**
+Geographic Boundaries 
+<embed type="text/html" src="img/xAI-site-zones-map.html" width="600" height="600">
+
+NDVI
+<embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="600" height="600">
+<embed type="text/html" src="img/xAI-ndvi-difference.html" width="600" height="600"> 
+
+
+**Results & Discussion**
 
 **Bibliography**
 
