@@ -144,16 +144,16 @@ I also looked specifically at the time periods associated with turbine activity 
 
 **Figures**  <br>
 Geographic Boundaries 
-<embed type="text/html" src="img/xAI-site-zones-map.html" width="600" height="600">
+<embed type="text/html" src="img/xAI-site-zones-map.html" width="400" height="400">
 
 NDVI
-<embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="700" height="600">
-<embed type="text/html" src="img/xAI-ndvi-difference.html" width="700" height="600"> 
+<embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="400" height="300">
+<embed type="text/html" src="img/xAI-ndvi-difference.html" width="400" height="300"> 
 
 LANDSAT Surface Temp
-<img src="img/xAI-landsat-temp-difference-by-year.png" style="width: 100%; max-width: 700px; height: auto;">
-<img src="img/xAI-landsat-colossus1-turbine-map.png" style="width: 100%; max-width: 700px; height: auto;">
-<img src="img/xAI-landsat-southaven-turbine-map.png" style="width: 100%; max-width: 700px; height: auto;">
+<img src="img/xAI-landsat-temp-difference-by-year.png" style="width: 100%; max-width: 400px; height: auto;">
+<img src="img/xAI-landsat-colossus1-turbine-map.png" style="width: 100%; max-width: 400px; height: auto;">
+<img src="img/xAI-landsat-southaven-turbine-map.png" style="width: 100%; max-width: 400px; height: auto;">
 
 **Results & Discussion**  <br>
 Vegetation: 
