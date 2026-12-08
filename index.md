@@ -112,7 +112,31 @@ With the help of ChatGPT, I explored this discrepancy further and found that the
 [View the full repository here.](https://github.com/alexapapanikolaou/04-earth-data-final-project)<br>
 <br>
 **Background**
+The growing use of artificial intelligence (AI) has accelerated the development of hyperscale data centers, raising concerns about their environmental footprint. These facilities require substantial amounts of electricity for computational processes and cooling systems and can place additional pressure on local water resources (Guidi et al., 2026; Krawec, 2026).
+Guidi et al. (2026) assessed 403 hyperscale data centers operating in the United States between May 2024 and April 2025, estimating that these facilities were responsible for approximately 21–31 million metric tons of CO₂ emissions. However, their regional grid-based emissions attribution methodology may not fully capture emissions from dedicated on-site and near-site electricity generation. While fossil fuel-powered generators produce carbon emissions that contribute to global climate change, they also release pollutants that directly affect local air quality and human health, including nitrogen oxides, fine particulate matter, and formaldehyde (Hilt, 2026).
+Beyond air pollution, data centers can alter the local thermal environment through the release of anthropogenic waste heat. Molla (2026) examined land surface temperature (LST), vegetation, and socioeconomic characteristics surrounding 46 data center buildings across Phoenix, Arizona. The study introduced the concept of Digital Heat Islands (DHIs) to describe localized thermal anomalies associated with continuously operating digital infrastructure. Data center surroundings exhibited higher surface temperatures, lower vegetation greenness, and disproportionate proximity to socioeconomically vulnerable communities.
+Sailor et al. (2026) further investigated these thermal impacts through direct air temperature measurements surrounding four operational data centers in Phoenix. The researchers recorded average downwind warming of 0.7–0.9°C, with maximum increases of 2.2°C and detectable warming up to 500 m from facility boundaries.
+
+I selected xAI’s Colossus data center cluster because of its rapid development, reliance on dedicated natural gas power generation, and proximity to communities already experiencing significant environmental health burdens.
+Between 2024 and 2026, xAI developed four major infrastructure sites in the Memphis–Southaven metropolitan area, all occupying previously developed industrial or commercial properties:
+
+* Colossus 1: A former Electrolux factory that began operating as a data center in September 2024.
+* Colossus 2: A former warehouse acquired in March 2025.
+* Colossus 3: A former GXO Logistics warehouse acquired in December 2025.
+* Southaven turbine plant: A former Duke Energy power plant property acquired in July 2025 to support Colossus 2.
+
+In April 2025, more than 30 unpermitted natural gas turbines were reported operating at Colossus 1. In January 2026, Floodlight captured thermal imagery showing 15 unpermitted turbines operating in Southaven (Simon, 2026). Subsequent satellite-based studies identified substantial increases in nitrogen oxide emissions and a cross-state air pollution hotspot affecting approximately 116,000 predominantly Black residents (Gauld et al., 2026; Qiang et al., 2026).
+Building upon existing research, this project investigates whether the development and operation of the Colossus cluster are associated with localized warming and changes in vegetation, while exploring whether thermal signatures of turbine activity can be detected using satellite imagery.
+
 **Methods**
+I obtained the boundaries of the four xAI sites from OpenStreetMap and projected them to UTM Zone 15N (EPSG:32615). For each site, I created a near zone encompassing the facility and surrounding land within 500 m and a far zone extending from 500 m to 3 km. These distances were informed by Sailor et al. (2026) and Molla (2026). To prevent neighboring xAI facilities from influencing reference areas, I excluded the combined near zones of all four facilities from each far zone.
+
+Vegetation Analysis:
+I obtained MODIS Normalized Difference Vegetation Index (NDVI) imagery at 250 m spatial resolution and 16-day temporal resolution from NASA’s AppEEARS for July of each year between 2017 and 2026. I calculated the mean NDVI within each near and far zone and subtracted the far-zone mean from the near-zone mean. Negative values indicate lower relative vegetation greenness near the facility.
+
+Land Surface Temperature Analysis: 
+I obtained Landsat 8 and 9 surface temperature imagery from 2017 to 2026 and masked cloudy pixels using the QA_PIXEL band, retaining 119 scenes. For each observation, I subtracted the mean temperature of the far zone from the mean temperature within the facility boundary. These differences were averaged annually to examine temperature trends while reducing the influence of regional weather variability.
+I also conducted a targeted analysis of periods associated with turbine activity at Colossus 1 (September 2024–May 2025) and Southaven (August 2025–November 2026), comparing temperatures with corresponding months between 2017 and 2023. Spatial temperature change maps were generated after subtracting the average temperature change across the study area to identify localized thermal anomalies.
 
 **Figures**
 Geographic Boundaries 
@@ -122,8 +146,24 @@ NDVI
 <embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="700" height="600">
 <embed type="text/html" src="img/xAI-ndvi-difference.html" width="700" height="600"> 
 
+LANDSAT Surface Temp
+
 
 **Results & Discussion**
+Vegetation: 
+Relative NDVI declined at three of the four sites. Between 2017 and 2026, Colossus 2 decreased from +0.02 to −0.23, while Colossus 3 decreased from −0.04 to −0.34. However, these declines began around 2020, before xAI acquired the properties, suggesting that previous development contributed to the observed vegetation patterns.
+Southaven exhibited the clearest temporal association with xAI’s development, with relative NDVI declining sharply to −0.21 in 2026. Colossus 1 maintained relatively stable NDVI values, potentially reflecting the reuse of an existing industrial facility.
+
+Land Surface Temperature: 
+Colossus 1 was approximately 3.3°C warmer than its surroundings before 2024 and 5.0°C warmer by 2026. During the turbine study period, its relative temperature was approximately 1.0°C higher than during corresponding historical months. Warming despite relatively stable NDVI suggests that vegetation changes alone may not explain this increase.
+Colossus 2 and Colossus 3 also exhibited warming, transitioning from 5.5°C and 4.3°C cooler than their surroundings in 2017 to approximately 0°C and 2.4°C warmer, respectively, in 2026. Much of this warming preceded xAI’s arrival and coincided with declining NDVI.
+
+Southaven exhibited an overall decline in relative surface temperature. However, spatial analysis identified a localized thermal anomaly immediately south of the main building that may correspond to turbine infrastructure.
+These findings complement Molla’s (2026) Digital Heat Island framework by demonstrating the importance of historical land use when attributing environmental changes to data center development. The warming observed at Colossus 1 is also consistent with the potential contribution of anthropogenic waste heat examined by Sailor et al. (2026), although its source cannot be isolated through this analysis.
+
+**Limitations and Conclusion**
+The relatively coarse resolution of MODIS imagery limits the detection of small-scale vegetation changes. Additionally, Landsat measures daytime surface temperature rather than ambient air temperature, making it difficult to distinguish anthropogenic waste heat from solar heating. Turbine operation could not be independently confirmed at the time of each satellite observation.
+Overall, the findings highlight both the potential and limitations of satellite imagery for evaluating the localized environmental impacts of AI infrastructure. Incorporating historical baselines is particularly important for distinguishing pre-existing industrial environmental conditions from changes associated with data center development. Given the documented air pollution surrounding the Colossus cluster, further investigation of its thermal impacts would contribute to a more comprehensive understanding of the environmental burdens experienced by surrounding communities.
 
 **Bibliography**
 
