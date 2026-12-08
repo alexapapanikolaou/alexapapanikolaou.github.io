@@ -119,8 +119,8 @@ Geographic Boundaries
 <embed type="text/html" src="img/xAI-site-zones-map.html" width="600" height="600">
 
 NDVI
-<embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="600" height="600">
-<embed type="text/html" src="img/xAI-ndvi-difference.html" width="600" height="600"> 
+<embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="700" height="600">
+<embed type="text/html" src="img/xAI-ndvi-difference.html" width="700" height="600"> 
 
 
 **Results & Discussion**
