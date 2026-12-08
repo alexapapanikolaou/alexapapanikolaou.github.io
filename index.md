@@ -147,7 +147,9 @@ NDVI
 <embed type="text/html" src="img/xAI-ndvi-difference.html" width="700" height="600"> 
 
 LANDSAT Surface Temp
-
+<embed type="text/html" src="img/xAI-landsat-temp-difference-by-year.png" width="600" height="600">
+<embed type="text/html" src="img/xAI-landsat-colossus1-turbine-map.png" width="600" height="600">
+<embed type="text/html" src="img/xAI-landsat-southaven-turbine-map.png" width="600" height="600">
 
 **Results & Discussion**  <br>
 Vegetation: 
