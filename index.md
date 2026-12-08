@@ -144,7 +144,9 @@ I also looked specifically at the time periods associated with turbine activity 
 
 **Figures**  <br>
 **Geographic Boundaries**  <br>
-<embed type="text/html" src="img/xAI-site-zones-map.html" width="400" height="400">
+<iframe src="img/xAI-site-zones-map.html"
+        style="width: 100%; height: 500px; border: none;">
+</iframe>
 
 **NDVI**  <br>
 <embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="400" height="300">
