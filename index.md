@@ -127,6 +127,8 @@ Between 2024 and 2026, xAI rapidly developed four major infrastructure sites in 
 * Colossus 3: A former GXO Logistics warehouse acquired in December 2025.
 * Southaven turbine plant: A former Duke Energy power plant property acquired in July 2025 to support Colossus 2.
 
+A study from the Federation of American Scientists used satellite imagery to monitor the construction timeline and development of the Colossus 1 Data center and revealed inconsistencies between commercial announcements and on-the-ground activity visible in satellite imagery, showing that official construction timelines, infrastructure permits, and company publications cannot be relied upon exclusively for insights into data center development (FAS, 2026).
+
 In April 2025, more than 30 unpermitted natural gas turbines were reported operating at Colossus 1 (Simon, 2026). In January 2026, Floodlight captured thermal imagery showing 15 unpermitted turbines operating in Southaven (Simon, 2026). Subsequent satellite-based studies identified substantial increases in nitrogen oxide emissions and a cross-state air pollution hotspot affecting approximately 116,000 predominantly Black residents (Gauld et al., 2026; Qiang et al., 2026).
 Building upon existing research, this project investigates whether the development and operation of the Colossus cluster are associated with localized warming and changes in vegetation, while exploring whether thermal signatures of turbine activity can be detected using satellite imagery.
 
