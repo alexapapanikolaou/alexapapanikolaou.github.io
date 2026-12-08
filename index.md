@@ -149,8 +149,13 @@ I also looked specifically at the time periods associated with turbine activity 
 </iframe>
 
 **NDVI**  <br>
-<embed type="text/html" src="img/xAI-ndvi-near-vs-far.html" width="400" height="300">
-<embed type="text/html" src="img/xAI-ndvi-difference.html" width="400" height="300"> 
+<iframe src="img/xAI-ndvi-near-vs-far.html"
+        style="width: 100%; height: 500px; border: none;">
+</iframe>
+
+<iframe src="img/xAI-ndvi-difference.html"
+        style="width: 100%; height: 500px; border: none;">
+</iframe>
 
 **Surface Temperature**  <br>
 <img src="img/xAI-landsat-temp-difference-by-year.png" style="width: 100%; max-width: 400px; height: auto;">
